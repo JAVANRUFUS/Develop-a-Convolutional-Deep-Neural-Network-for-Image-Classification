@@ -71,8 +71,8 @@ def train_model(model, train_loader, num_epochs=3):
             optimizer.step()
             running_loss += loss.item()
 
-        print('Name:PRAVEEN RAJ R')
-        print('Register Number: 212224230207')
+        print('Name: javan rufus J')
+        print('Register Number: 212224230104')
         print(f'Epoch [{epoch+1}/{num_epochs}], Loss: {running_loss/len(train_loader):.4f}')
 ```
 
